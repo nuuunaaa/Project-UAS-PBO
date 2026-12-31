@@ -1,0 +1,178 @@
+<!doctype html>
+<!-- HTML5 declaration: memberi tahu browser standar dokumen yang digunakan. -->
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#00545f">
+  <meta name="description" content="Panduan sederhana untuk mengenali tipe kulit wajah dan menyusun rutinitas skincare dasar yang sesuai.">
+  <title>Find MySkin</title>
+  <link rel="icon" type="image/png" href="public/images/rona-mark.png?v=2">
+  <link rel="stylesheet" href="public/css/style.css?v=11">
+  <script src="public/js/skin-advisor.js?v=3" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#beranda" aria-label="Rona, kembali ke beranda">
+      <span class="brand-mark" aria-hidden="true"><img src="public/images/rona-mark.png?v=2" alt=""></span>
+      <img class="brand-wordmark" src="public/images/rona-wordmark.png?v=1" alt="">
+    </a>
+    <nav aria-label="Navigasi utama">
+      <a href="#kenali">Kenali kulit</a>
+      <a href="#rutinitas">Rutinitas</a>
+      <a href="#panduan">Panduan</a>
+    </nav>
+    <a class="header-cta" href="#kenali">Mulai cek <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <!-- main adalah konten utama halaman; section membagi konten per topik. -->
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> PANDUAN SKINCARE YANG LEBIH PERSONAL</p>
+        <h1>Kulitmu punya cerita.<br><em>Yuk, kenali.</em></h1>
+        <p class="hero-description">Mulai dari hal sederhana: pahami tipe kulit, lalu pilih rutinitas yang terasa pas untuk kebutuhanmu.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#kenali">Kenali tipe kulit <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#panduan">Baca panduannya <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-note"><span class="note-icon" aria-hidden="true">❋</span> Tidak perlu banyak langkah. Mulai dari yang dasar dan konsisten.</div>
+      </div>
+      <div class="hero-art" aria-label="Ilustrasi rutinitas skincare sederhana">
+        <div class="art-glow"></div>
+        <div class="art-orbit orbit-one"></div>
+        <div class="art-orbit orbit-two"></div>
+        <div class="art-center">
+          <span class="art-sun" aria-hidden="true">❁</span>
+          <span class="art-word">your skin,<br><i>your rhythm</i></span>
+          <span class="art-caption">A GENTLER KIND OF CARE</span>
+        </div>
+        <div class="floating-note note-cleanse"><span>01</span> Bersihkan</div>
+        <div class="floating-note note-moisturize"><span>02</span> Lembapkan</div>
+        <div class="floating-note note-protect"><span>03</span> Lindungi</div>
+        <span class="art-sparkle sparkle-one" aria-hidden="true">✿</span>
+        <span class="art-sparkle sparkle-two" aria-hidden="true">❀</span>
+      </div>
+      <div class="hero-bottom"><span>01 / PAHAMI KULITMU</span><span class="scroll-hint">SCROLL UNTUK MULAI <span aria-hidden="true">↓</span></span></div>
+    </section>
+
+    <section class="section identify-section" id="kenali">
+      <div class="section-heading">
+        <p class="eyebrow"><span></span> LANGKAH PERTAMA</p>
+        <h2>Mulai dengan<br><em>mendengarkan kulitmu.</em></h2>
+        <p>Jawab berdasarkan kondisi kulit setelah mencuci wajah dengan lembut dan membiarkannya tanpa produk selama sekitar 30–60 menit.</p>
+      </div>
+
+      <div class="identify-grid">
+        <aside class="how-card">
+          <span class="step-number">01—03</span>
+          <h3>Cara mengamati</h3>
+          <ol>
+            <li><span>01</span><div><b>Bersihkan</b><small>Cuci wajah dengan pembersih lembut, lalu keringkan tanpa menggosok.</small></div></li>
+            <li><span>02</span><div><b>Tunggu sebentar</b><small>Diamkan 30–60 menit tanpa skincare atau riasan.</small></div></li>
+            <li><span>03</span><div><b>Perhatikan</b><small>Amati rasa kencang, minyak, atau kemerahan yang muncul.</small></div></li>
+          </ol>
+          <div class="how-tip"><span aria-hidden="true">✿</span> Kondisi kulit bisa berubah karena cuaca, usia, dan lingkungan. Ulangi pengamatan di hari berbeda bila hasilnya belum jelas.</div>
+        </aside>
+
+        <div class="quiz-card">
+          <div class="quiz-card-heading">
+            <div><p class="eyebrow">CEK SINGKAT </p><h3>Seperti apa kondisi kulitmu?</h3></div>
+            <span class="quiz-flower" aria-hidden="true">❁</span>
+          </div>
+          <!-- Form mengumpulkan jawaban; fieldset dan legend mengelompokkan pertanyaan radio. -->
+          <form id="skin-quiz">
+            <fieldset>
+              <legend>Setelah menunggu, kulit wajahmu terasa…</legend>
+              <label class="choice"><input type="radio" name="skinType" value="normal" required><span class="choice-mark"></span><span class="choice-copy"><b>Nyaman dan seimbang</b><small>Tidak terasa kering atau berminyak berlebihan.</small></span><span class="choice-arrow" aria-hidden="true">↗</span></label>
+              <label class="choice"><input type="radio" name="skinType" value="dry"><span class="choice-mark"></span><span class="choice-copy"><b>Kencang, kasar, atau bersisik</b><small>Terutama terasa kering di sebagian besar wajah.</small></span><span class="choice-arrow" aria-hidden="true">↗</span></label>
+              <label class="choice"><input type="radio" name="skinType" value="oily"><span class="choice-mark"></span><span class="choice-copy"><b>Berkilau atau berminyak merata</b><small>Biasanya tampak mengilap di banyak area wajah.</small></span><span class="choice-arrow" aria-hidden="true">↗</span></label>
+              <label class="choice"><input type="radio" name="skinType" value="combination"><span class="choice-mark"></span><span class="choice-copy"><b>Area T berminyak, pipi lebih kering</b><small>Dahi, hidung, dagu berbeda dengan area pipi.</small></span><span class="choice-arrow" aria-hidden="true">↗</span></label>
+              <label class="choice"><input type="radio" name="skinType" value="sensitive"><span class="choice-mark"></span><span class="choice-copy"><b>Mudah kemerahan, gatal, atau perih</b><small>Kulit sering terasa bereaksi pada produk atau lingkungan.</small></span><span class="choice-arrow" aria-hidden="true">↗</span></label>
+            </fieldset>
+            <fieldset class="sensitivity-question">
+              <legend>Apakah kulitmu sering terasa perih, gatal, atau kemerahan setelah memakai produk?</legend>
+              <div class="toggle-options">
+                <label><input type="radio" name="sensitive" value="yes" required><span>Ya, cukup sering</span></label>
+                <label><input type="radio" name="sensitive" value="no"><span>Tidak / jarang</span></label>
+              </div>
+            </fieldset>
+            <button class="button button-lime" type="submit">Lihat panduan untukku <span aria-hidden="true">↗</span></button>
+            <p class="form-hint">Jawabanmu diproses di browser ini dan tidak disimpan.</p>
+          </form>
+
+          <section class="result-card" id="skin-result" aria-live="polite" aria-atomic="true" hidden>
+            <div class="result-topline"><span class="result-icon" aria-hidden="true">✿</span><span>HASIL PENGAMATAN AWAL</span></div>
+            <h3 data-result-title></h3>
+            <p data-result-description></p>
+            <div class="result-advice"><b>Mulai dari rutinitas ini</b><ul data-result-advice></ul></div>
+            <p class="sensitive-note" data-sensitive-note hidden></p>
+            <section class="product-results" id="recommendation-results" aria-live="polite" hidden>
+              <div class="product-results-heading">
+                <div><p class="eyebrow">PILIHAN PRODUK</p><h4>Referensi untuk tipe kulitmu</h4></div>
+                <span class="product-count" data-product-count></span>
+              </div>
+              <div class="product-list" data-product-list></div>
+              <p class="product-disclosure" data-product-disclosure></p>
+            </section>
+            <button type="button" class="text-button" id="reset-quiz">Coba lagi <span aria-hidden="true">↻</span></button>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="routine-section" id="rutinitas">
+      <div class="routine-intro">
+        <p class="eyebrow"><span></span> RUTINITAS DASAR</p>
+        <h2>Yang sederhana<br><em>sering kali cukup.</em></h2>
+        <p>Bangun rutinitas yang mudah dijalani dulu. Tambahkan produk lain hanya jika memang dibutuhkan kulitmu.</p>
+        <a class="text-link" href="#kenali">Sesuaikan dengan kulitku <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="routine-list">
+        <article class="routine-item">
+          <span class="routine-count">01</span><span class="routine-symbol" aria-hidden="true">◌</span>
+          <div><h3>Bersihkan dengan lembut</h3><p>Pilih pembersih yang tidak membuat kulit terasa tertarik. Hindari menggosok wajah terlalu keras.</p></div>
+          <span class="routine-time">PAGI & MALAM</span>
+        </article>
+        <article class="routine-item">
+          <span class="routine-count">02</span><span class="routine-symbol" aria-hidden="true">◒</span>
+          <div><h3>Jaga kelembapan</h3><p>Gunakan pelembap yang terasa nyaman. Kulit kering dapat mencari formula dengan gliserin atau ceramide; kulit berminyak bisa mencoba tekstur ringan.</p></div>
+          <span class="routine-time">SETELAH MEMBERSIHKAN</span>
+        </article>
+        <article class="routine-item">
+          <span class="routine-count">03</span><span class="routine-symbol" aria-hidden="true">☼</span>
+          <div><h3>Lindungi dari matahari</h3><p>Pilih tabir surya broad-spectrum, minimal SPF 35, dan gunakan ulang sesuai petunjuk—terutama saat lama beraktivitas di luar.</p></div>
+          <span class="routine-time">PAGI & SIANG</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="guide-section" id="panduan">
+      <div class="guide-heading">
+        <p class="eyebrow"><span></span> CATATAN KECIL</p>
+        <h2>Kenali kulit.<br><em>Tanpa terburu-buru.</em></h2>
+      </div>
+      <div class="guide-content">
+        <p>Selain mengamati sensasi setelah mencuci wajah, kamu bisa melihat tekstur kulit sepanjang hari atau menepuk wajah dengan kertas minyak. Minyak di seluruh wajah dapat mengarah ke kulit berminyak; minyak di zona T dengan area pipi yang lebih kering dapat mengarah ke kulit kombinasi.</p>
+        <p>Jika kulit sering bereaksi, pilih produk sederhana dan perkenalkan satu per satu. Tipe kulit bukan diagnosis, dan kebutuhan kulit dapat berubah. Hentikan pemakaian bila muncul reaksi yang mengganggu; konsultasikan ke dokter kulit jika keluhan menetap atau berat.</p>
+        <div class="source-links">
+          <span>SUMBER BACAAN</span>
+          <a href="https://www.alodokter.com/4-cara-mengetahui-tipe-kulit-wajah-yang-mudah-dilakukan" target="_blank" rel="noopener noreferrer">Cara mengetahui tipe kulit wajah — Alodokter <span aria-hidden="true">↗</span></a>
+          <a href="https://www.alodokter.com/kenali-jenis-kulit-wajah-dan-cara-merawatnya-di-sini" target="_blank" rel="noopener noreferrer">Jenis kulit wajah dan cara merawatnya — Alodokter <span aria-hidden="true">↗</span></a>
+          <a href="https://www.alodokter.com/tabir-surya-sahabat-kulit-putih" target="_blank" rel="noopener noreferrer">Panduan memilih tabir surya — Alodokter <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="disclaimer">
+      <span aria-hidden="true">✿</span><p><b>Catatan penting</b> — Panduan ini bersifat edukasi umum, bukan diagnosis atau pengganti konsultasi medis. Jika kamu mengalami iritasi berkepanjangan, alergi, atau kondisi kulit yang mengkhawatirkan, temui dokter atau dokter spesialis kulit.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="#beranda"><span class="brand-mark" aria-hidden="true"><img src="public/images/rona-mark.png?v=2" alt=""></span><span>rona<span class="brand-dot">.</span></span></a>
+    <span>Perawatan kulit dimulai dari mengenali diri sendiri.</span>
+    <a href="#beranda">Kembali ke atas ↑</a>
+  </footer>
+</body>
+</html>
